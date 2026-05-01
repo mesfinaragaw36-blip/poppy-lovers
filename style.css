@@ -1,0 +1,180 @@
+* {
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+.blueBG {
+    background-color: darkslateblue;
+}
+
+.puppies-section, .puppies3 {
+    display: flex;
+    justify-content: space-evenly;
+    margin: 30px auto;
+    max-width: 960px;
+    width: 100%;
+    padding: 0 15px;
+}
+
+.puppies-section > div,
+.puppies3 > div {
+    flex: 1;
+}
+
+.banner {
+    margin-bottom: 40px;
+}
+
+.banner img {
+    width: 100%;
+    display: block;
+}
+
+.h2 {
+    text-align: center;
+    font-size: 50px;
+}
+
+.missng {
+    width: 100%;
+    height: auto;
+    min-height: 200px;
+    background-color: orangered;
+    margin-right: 5px;
+    margin-left: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.missing-puppy {
+    font-size: 30px;
+    text-align: center;
+    padding: 20px;
+}
+
+img {
+    width: 100%;
+ }
+ /*
+.puppies-section,
+.missng,
+.imag3{
+width: 33%;
+} */
+/* .puppies-section,
+.missng,
+.imag3 img{
+width: 100%;
+} */
+#myheader{
+    padding-top: 27px;
+    padding-bottom: 24px;
+    color: white;
+    text-align: center;
+}
+
+footer {
+    margin-top: 75px;
+    padding-top: 70px;
+    padding-bottom: 70px;
+    color: white;
+    text-align: center;
+    font-size: 35px;
+}
+
+#last-puppy1 {
+    margin-right: 13px;
+}
+
+#last-puppy2 {
+    margin-left: 13px;
+}
+
+/* ── Tablet (max 768px) ── */
+@media (max-width: 768px) {
+    .h2 {
+        font-size: 32px;
+    }
+
+    .puppies-section, .puppies3 {
+        flex-wrap: wrap;
+        gap: 15px;
+        padding: 0 10px;
+    }
+
+    .puppies-section > div,
+    .puppies3 > div {
+        flex: 1 1 45%;
+    }
+
+    .missng {
+        min-height: 150px;
+        margin: 0;
+    }
+
+    .missing-puppy {
+        font-size: 22px;
+        padding: 15px;
+    }
+
+    footer {
+        font-size: 22px;
+        padding-top: 40px;
+        padding-bottom: 40px;
+        margin-top: 40px;
+    }
+
+    #last-puppy1, #last-puppy2 {
+        margin: 0;
+    }
+}
+
+/* ── Mobile (max 480px) ── */
+@media (max-width: 480px) {
+    .h2 {
+        font-size: 24px;
+        padding: 10px 0;
+    }
+
+    .puppies-section, .puppies3 {
+        flex-direction: column;
+        gap: 12px;
+        padding: 0 10px;
+        margin: 15px auto;
+    }
+
+    .puppies-section > div,
+    .puppies3 > div {
+        flex: 1 1 100%;
+    }
+
+    .missng {
+        min-height: 120px;
+        margin: 0;
+    }
+
+    .missing-puppy {
+        font-size: 18px;
+        padding: 20px 10px;
+    }
+
+    .banner {
+        margin-bottom: 20px;
+    }
+
+    footer {
+        font-size: 18px;
+        padding-top: 30px;
+        padding-bottom: 30px;
+        margin-top: 25px;
+    }
+
+    #myheader h2 {
+        font-size: 20px;
+    }
+
+    #last-puppy1, #last-puppy2 {
+        margin: 0;
+    }
+}
